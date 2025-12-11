@@ -1,0 +1,7 @@
+pillow
+pytesseract
+pyttsx3
+SpeechRecognition
+pyaudio
+opencv-python
+numpy
